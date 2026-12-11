@@ -82,6 +82,7 @@
 5. 实时画面的话题名、分辨率和帧率，以及参考标注文件和统计结果。统计表字段为帧号、参考框数、检出数、漏检数、误检数。
 6. 案例帧的原图、标注图和判断依据。
 7. 一个可复现的失败样例，任选图像与云台角度错配、标定样本只改变单轴角度或仿真画面中无装甲板。记录输入、现象和判断依据。
+8. 用了开源模型需要展示标注四点模型的过程记录，至少标注五十张。
 
 ## 验收
 
@@ -94,8 +95,7 @@
 
 
 
-
-参考仓库：
+## 参考仓库：
 https://github.com/Blackjack200/bevy_robomaster_simulator
 https://github.com/SZURPVision/26_NNDeployment_Lib_and_Detection_Models
 https://github.com/chenjunnn/rm_auto_aim/tree/main/armor_detector
